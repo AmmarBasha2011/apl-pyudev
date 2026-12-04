@@ -1,0 +1,20 @@
+{
+  "name": "pyudev",
+  "package": "pyudev",
+  "version": "1.0.0",
+  "title": "مكتبة pyudev — مكتبة pyudev للغة APL للغة APL",
+  "description": "مكتبة pyudev للغة APL. كلمات عربية للغة APL تلف حزمة pyudev.",
+  "entry": "pyudev_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyudev"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyudev"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyudev"
+}
