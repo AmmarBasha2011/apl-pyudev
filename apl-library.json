@@ -3,7 +3,7 @@
  "package": "pyudev",
  "version": "1.0.0",
  "title": "مكتبة pyudev للغة APL",
- "description": "مكتبة pyudev للغة APL. كلمات عربية للغة APL تلف حزمة pyudev.",
+ "description": "مراقبة أجهزة لينكس بأسماء عربية: الاكتشاف والأحداث والخصائص.",
  "entry": "pyudev_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
